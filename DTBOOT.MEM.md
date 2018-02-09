@@ -16,6 +16,7 @@
         date by Digital Equipment Corporation.
         Page 2
         DTBOOT
+
         TABLE OF CONTENTS
         Page
         1.0     Purpose of DTBOOT                      3
@@ -25,9 +26,8 @@
         5.0     Compatibility with TOPS10 Monitor      6
         6.0     Assembly and READIN of DTBOOT          7
         Appendix - DTBOOT Summary for Operators      8
-        Page 3
-        DTBOOT
-        1.0  PURPOSE OF DTBOOT
+
+1.0  PURPOSE OF DTBOOT
         DTBOOT is a bootstrap program intended to transfer  programs
         between  PDP-10  core  storage  and  standard  format PDP-10
         DECtape files, and to perform other utility  functions  with
@@ -54,7 +54,8 @@
         A simple command string, with handy defaults,  is
         typed  by
         the operator to control DTBOOT.
-        2.0  COMMANDS TO DTBOOT
+
+2.0  COMMANDS TO DTBOOT
         The commands for DTBOOT are best described  by  showing  the
         longest form and then showing the simplifications provided.
         The full command to load the file  TOPS10.SAV  from  DECtape
@@ -62,8 +63,6 @@
         DTA3:TOPS10.SAV/L
         The command terminator may be carriage return, or any  other
         control character or ALTMODE.
-        Page 4
-        DTBOOT
         The unit specifier DTA3:   is  actually  examined  only  for
         numeric  characters,  so it can be abbreviated to simply 3:.
         If a series of commands is  performed  addressing  the  same
@@ -104,14 +103,13 @@
         /K  Kill (delete) the specified file from the tape.
         /Z  Zero the directory of the tape.  To  set  the       tape
         identifier   to   TAPE99,   for   instance,     type
-        Page 5
-        DTBOOT
         3:^TAPE99/Z.     The  uparrow  precedes   the   tape
         identifier, as in FILEX.
         Obviously, not all of these commands require all  arguments.
         For  example,  a  filename  would  be  ignored  with  the /Z
         command.
-        3.0  TAPE FORMAT
+        
+3.0  TAPE FORMAT
         DECtapes read and written by DTBOOT are entirely  compatible
         with  the  TOPS10 monitor system, and are fully described in
         the TOPS10 documentation.  This section  is  provided  as  a
@@ -151,13 +149,12 @@
         successive  blocks  of  a  file.   If  required,  the   same
         procedure   is  used  to  allocate  blocks  in  the  reverse
         direction, starting at block 1101, should the file  be  long
-        Page 6
-        DTBOOT
         enough to reach that end of the tape, and any skipped blocks
         become used on the  reverse  pass.   DTBOOT  is  capable  of
         efficiently  reading  and  writing  files  allocated in this
         manner.
-        4.0  COMPARISON WITH TENDMP
+
+4.0  COMPARISON WITH TENDMP
         It is intended  that  DTBOOT  supersede  TENDMP.   The  only
         advantages  TENDMP  holds  over  DTBOOT  are  that TENDMP is
         smaller than DTBOOT, and that TENDMP  may  be  called  as  a
@@ -180,15 +177,15 @@
         4.  More nearly standard command strings.
         5.  Useful defaults.
         6.  Ability to set tape-identifier words.
-        5.0  COMPATIBILITY WITH TOPS10 MONITOR
+
+5.0  COMPATIBILITY WITH TOPS10 MONITOR
         There are no known incompatibilities with TOPS10, aside from
         the failure of DTBOOT to provide dates on output files.
-        6.0  ASSEMBLY AND READIN OF DTBOOT
+
+6.0  ASSEMBLY AND READIN OF DTBOOT
         As with TENDMP and BOOTS, DTBOOT is  assembled  by  MACRO-10
         from a single source file onto a paper tape.
         DTBOOT resides at the top of user core,  and  thus  must  be
-        Page 7
-        DTBOOT
         assembled  for the proper memory size.  The default is for a
         64K system.  The parameter CORE can be set to the number  of
         words of memory to produce another size of DTBOOT.
@@ -212,9 +209,8 @@
         DTBOOT is 575 words long, and is intended to  be  stored  on
         DECtape  in this area.  As yet, the means for writing DTBOOT
         onto a DECtape's bootstrap area are not yet available.
-        Page 8
-        DTBOOT
-        APPENDIX  DTBOOT SUMMARY FOR OPERATORS
+
+APPENDIX  DTBOOT SUMMARY FOR OPERATORS
         DTBOOT is loaded from paper tape via the  READIN  switch  on
         the  PDP-10.   DTBOOT  starts  at  77000(32K),  137000(48K),
         177000(64K), 237000(80K), etc.
