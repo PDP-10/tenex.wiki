@@ -8,3 +8,7 @@ There are many script files with hints how to assemble TENEX, e.g. ASSAIC.CMD, L
 ---
 
 The files STENEX.MAC and PROLOG.MAC should be assembled to produce universal files.  However, they don't have any END statement, and STENEX even lacks the UNIVERSAL directive.  I found a clue in the file SYSSTENEX.RUN.  It says it should be assembled like `TTY:,STENEX,TTY:`.  The first TTY: input should be `UNIVERSAL` and optionally some parameters.  The second input should be `END`.  Presumably PROLOG should also be assembled similarly.  Maybe `PARAMS,PROLOG,TTY:` and enter `END`.
+
+---
+
+\<134-TENEX>PARAMS.MAC uses `.DIRECTIVE XSRCVN`, which is not supported by any MACRO version I have found.
