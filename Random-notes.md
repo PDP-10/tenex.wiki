@@ -16,3 +16,7 @@ The files STENEX.MAC and PROLOG.MAC should be assembled to produce universal fil
 ---
 
 TENEX uses the `ORG` pseudo-op.  DEC MACRO has `.ORG`.  As luck would have it MACRO.10X *does* have `ORG`, so hopefully that's the version to use.  It doesn't have `.DIRECTIVE XSRCVN` though.
+
+---
+
+MACRO.10X is damaged: look for `^L^L^L^L` to find gaps in the file.  But \<CUSPS>MACRO.MAC is newer, and assembles cleanly.  It claims to have `;FIXES TO MAKE IT TENEX COMPATABLE`.
