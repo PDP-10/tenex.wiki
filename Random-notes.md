@@ -15,4 +15,4 @@ The files STENEX.MAC and PROLOG.MAC should be assembled to produce universal fil
 
 ---
 
-TENEX uses the ORG pseudo-op.  DEC MACRO has .ORG.  As luck would have it MACRO.10X *does* have ORG, so hopefully that's the version to use.  It doesn't have .DIRECTIVE XSRCVN though.
+TENEX uses the `ORG` pseudo-op.  DEC MACRO has `.ORG`.  As luck would have it MACRO.10X *does* have `ORG`, so hopefully that's the version to use.  It doesn't have `.DIRECTIVE XSRCVN` though.
