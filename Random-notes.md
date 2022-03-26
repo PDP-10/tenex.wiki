@@ -37,3 +37,8 @@ DSK,DSKPAK, *many* undefined symbols.  They seem to be in DSKPAK though.
 
 DEVICE, DIRECT: undefined symbols found in STENEX.
 
+---
+
+Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD:
+
+- [x] STENEX
