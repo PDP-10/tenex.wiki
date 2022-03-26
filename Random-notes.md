@@ -12,3 +12,7 @@ The files STENEX.MAC and PROLOG.MAC should be assembled to produce universal fil
 ---
 
 \<134-TENEX>PARAMS.MAC uses `.DIRECTIVE XSRCVN`, which is not supported by any MACRO version I have found.
+
+---
+
+TENEX uses the ORG pseudo-op.  DEC MACRO has .ORG.  As luck would have it MACRO.10X *does* have ORG, so hopefully that's the version to use.  It doesn't have .DIRECTIVE XSRCVN though.
