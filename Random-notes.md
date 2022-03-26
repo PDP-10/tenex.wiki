@@ -27,4 +27,13 @@ Another BBN vs DEC incompatibility: `ASSIGN` vs `.ASSIGN`.  \<CUSPS>MACRO.MAC ha
 
 ---
 
-\<CUSPS>MACRO will not assemble `PAGEM.MAC`: `? PA1050: ILLEGAL INSTRUCTION 0,,0 AT USER 24164`
+\<CUSPS>MACRO will not assemble PAGEM.MAC: `? PA1050: ILLEGAL INSTRUCTION 0,,0 AT USER 24164`
+
+---
+
+IMPDV complains about undefined symbols: ASNSX1, ASNSX2, NTWZX1, SNDIX1, SNDIX2, SNDIX3, SNDIX4, SNDIX5, SQX1, SQX2.  They should be defined by STENEX.
+
+DSK,DSKPAK, *many* undefined symbols.  They seem to be in DSKPAK though.
+
+DEVICE, DIRECT: undefined symbols found in STENEX.
+
