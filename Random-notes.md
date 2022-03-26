@@ -63,9 +63,16 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD:
 - [ ] IO - undefined macros: `IIC`, `DISMS`.
 - [ ] JSYS - errors.
 - [ ] LOOKUP - undefined symbols: `GJFX25`, `GJFX26`, `GJFX32`.
-- [ ] DECTAP, MAGTAP, DISC, FILINI, FILTTY
+- [ ] DECTAP
+- [ ] MAGTAP
+- [ ] DISC
+- [ ] FILINI
+- [ ] FILTTY
 - [x] HOSTS
-- [ ] LINEPR, PDP15, TV, NETWRK
+- [ ] LINEPR
+- [ ] PDP15
+- [ ] TV
+- [ ] NETWRK
 - [x] NIL
 - [ ] PTP: undefined symbols: `OPNX8`, `OPNX9`.
 - [ ] PTR: undefined symbols: `OPNX8`, `OPNX9`.
