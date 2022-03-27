@@ -11,7 +11,9 @@ The files STENEX.MAC and PROLOG.MAC should be assembled to produce universal fil
 
 ---
 
-\<134-TENEX>PARAMS.MAC uses `.DIRECTIVE XSRCVN`, which is not supported by any MACRO version I have found.
+\<134-TENEX>PARAMS.MAC uses `.DIRECTIVE XSRCVN`, which is not supported by any MACRO version I have found.""
+
+I will focus on \<133-TENEX> for now.  But it would also be possible to just remove XSRCVN; it doesn't seem to be used for anything really.
 
 ---
 
