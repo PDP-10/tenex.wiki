@@ -23,6 +23,8 @@ TENEX uses the `ORG` pseudo-op.  DEC MACRO has `.ORG`.  As luck would have it MA
 
 MACRO.10X is damaged: look for `^L^L^L^L` to find gaps in the file.  But \<CUSPS>MACRO.MAC is newer, and assembles cleanly.  It claims to have `;FIXES TO MAKE IT TENEX COMPATABLE`.
 
+But diffing and comparing MACRO.10X and \<CUSPS>MACRO.MAC it's possible to fill those gaps.  But CUSPS is newer anyway and seem to do quite well so far.
+
 ---
 
 Another BBN vs DEC incompatibility: `ASSIGN` vs `.ASSIGN`.  \<CUSPS>MACRO.MAC has `ASSIGN`.
