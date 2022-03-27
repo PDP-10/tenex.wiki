@@ -43,19 +43,19 @@ DEVICE, DIRECT: undefined symbols found in STENEX.
 
 Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD:
 
-- [x] STENEX
-- [x] PROLOG
-- [x] VERSIO
+- [x] STENEX=TTY:,STENEX,TTY:
+- [x] PROLOG=PARAMS.AI,PROLOG
+- [x] VERSIO=VERSIO,SYSNAM
 - [x] LDINIT
 - [ ] SCHED - undefined symbol.
-- [ ] PAGEM - crash.
+- [ ] PAGEM - **crash**.
 - [x] PISRV
 - [x] SWPMON
 - [x] FORKS
 - [x] TTYSRV
 - [ ] IMPDV - undefined symbols.
 - [ ] DSK - undefined symbols.
-- [x] FILEDE
+- [x] FILEDE=PARAMS.AI,FILE
 - [x] PSDOTY
 - [ ] DEVICE - undefined symbols.
 - [ ] DIRECT - undefined symbols.
