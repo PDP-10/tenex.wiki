@@ -19,15 +19,13 @@ I will focus on \<133-TENEX> for now.  But it would also be possible to just rem
 
 TENEX uses the `ORG` pseudo-op.  DEC MACRO has `.ORG`.  As luck would have it MACRO.10X *does* have `ORG`, so hopefully that's the version to use.  It doesn't have `.DIRECTIVE XSRCVN` though.
 
+Another BBN vs DEC incompatibility: `ASSIGN` vs `.ASSIGN`.  \<CUSPS>MACRO.MAC has `ASSIGN`.
+
 ---
 
 MACRO.10X is damaged: look for `^L^L^L^L` to find gaps in the file.  But \<CUSPS>MACRO.MAC is newer, and assembles cleanly.  It claims to have `;FIXES TO MAKE IT TENEX COMPATABLE`.
 
-But diffing and comparing MACRO.10X and \<CUSPS>MACRO.MAC it's possible to fill those gaps.  But CUSPS is newer anyway and seem to do quite well so far.
-
----
-
-Another BBN vs DEC incompatibility: `ASSIGN` vs `.ASSIGN`.  \<CUSPS>MACRO.MAC has `ASSIGN`.
+By diffing and comparing MACRO.10X and \<CUSPS>MACRO.MAC it's possible to fill those gaps.  But CUSPS is newer anyway and seem to do quite well so far.
 
 ---
 
