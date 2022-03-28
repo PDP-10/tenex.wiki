@@ -41,7 +41,7 @@ DEVICE, DIRECT: undefined symbols found in STENEX.
 
 ---
 
-Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD:
+Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Running on TOPS-20 V3A, but the host shouldn't matter much.
 
 - [x] STENEX=TTY:,STENEX,TTY:
 - [x] PROLOG=PARAMS.AI,PROLOG
