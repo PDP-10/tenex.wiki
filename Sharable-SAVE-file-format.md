@@ -2,7 +2,7 @@ These files are written in EXEC using the command
 
 `@SSAVE (PAGES FROM) N (TO) N, (FROM) N (TO) N ... (ON) FILE`
 
-TOPS-20 still retains support for this format.
+TOPS-20 still retains support for loading this format.
 
 #### OVERVIEW
 
