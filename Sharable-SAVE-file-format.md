@@ -2,6 +2,8 @@ These files are written in EXEC using the command
 
 `@SSAVE (PAGES FROM) N (TO) N, (FROM) N (TO) N ... (ON) FILE`
 
+TOPS-20 still retains support for this format.
+
 The file format consists of three sections:
 1. Page map, which is two pages.
 2. Data pages.
