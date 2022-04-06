@@ -53,32 +53,34 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Runn
 - [x] SWPMON
 - [x] FORKS
 - [x] TTYSRV
-- [ ] IMPDV - undefined symbols.
+- [x] IMPDV
 - [ ] DSK - undefined symbols.
 - [x] FILEDE=PARAMS.AI,FILE
 - [x] PSDOTY
-- [ ] DEVICE - undefined symbols.
-- [ ] DIRECT - undefined symbols.
+- [x] DEVICE
+- [x] DIRECT
 - [x] FREE
 - [x] FUTLII
-- [ ] GTJFN - undefined macros: `RFCOC`, `RFMOD`, `SFMOD`.
-- [ ] IO - undefined macros: `IIC`, `DISMS`.
-- [ ] JSYS - errors.
-- [ ] LOOKUP - undefined symbols: `GJFX25`, `GJFX26`, `GJFX32`.
-- [ ] DECTAP
-- [ ] MAGTAP
-- [ ] DISC
-- [ ] FILINI
-- [ ] FILTTY
+- [x] GTJFN
+- [x] IO
+- [x] JSYS
+- [x] LOOKUP
+- [x] DECTAP
+- [x] MAGTAP
+- [x] DISC
+- [x] FILINI
+- [x] FILTTY
 - [x] HOSTS
-- [ ] LINEPR
+- [x] LINEPR
 - [ ] PDP15
 - [ ] TV
-- [ ] NETWRK
+- [x] NETWRK
 - [x] NIL
-- [ ] PTP: undefined symbols: `OPNX8`, `OPNX9`.
-- [ ] PTR: undefined symbols: `OPNX8`, `OPNX9`.
+- [x] PTP
+- [x] PTR
 - [x] STRING
+- [x] MFLIN,MR,MFLOUT,DATIME
+- [x] EDDT
 - [x] POSTLD
 
 ---
@@ -106,3 +108,7 @@ Making sense of the CCL @-file, e.g. \<134-TENEX>ASSCL.CMD.
 - `%/NOSYSLIB/` - Prevents searching system libraries.
 - `%/SEGMENT:LOW/` - Load into low segment.
 - `%/SEGMENT:DEFAULT/` - Load into both? segments?
+
+---
+
+Most assembler problems fixed by assembling STENEX with `INTERF==1`.
