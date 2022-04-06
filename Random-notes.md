@@ -102,3 +102,7 @@ Making sense of the LOAD @-file, e.g. \<134-TENEX>ASSCL.CMD.
 - `%/NOSYSLIB/` - Prevents searching system libraries.
 - `%/SEGMENT:LOW/` - Load into low segment.
 - `%/SEGMENT:DEFAULT/` - Load into both? segments?
+
+---
+
+Maybe the `.CMD` file is for CCL.
