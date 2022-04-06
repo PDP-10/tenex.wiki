@@ -83,11 +83,15 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Runn
 
 ---
 
-Making sense of the LOAD @-file, e.g. \<134-TENEX>ASSCL.CMD.
+The `LOD10X.RUN` script is for RUNFIL.  It starts `CCL` which does `LOAD @ASSCL.CMD`.  The `CMD` file is interpreted by `CCL`.
 
-`/` starts a switch parsed by LOAD.  `%` starts a switch passed to LINK.
+---
 
-- `/LINK` - "Obsolete".  Says to use LINK-10?
+Making sense of the CCL @-file, e.g. \<134-TENEX>ASSCL.CMD.
+
+`/` starts a switch parsed by CCL.  `%` starts a switch passed to LINK.
+
+- `/LINK` - Use LINK10 rather than LOADER.
 - `%/NOINIT/` - Prevents loading of LINK's initial global symbol table (JOBDAT).
 - `/MAP:MAP` - Produce `MAP.MAP` loader map file.
 - `%/SYMSEG:L/` - Places the symbol table in the low segment.
@@ -102,7 +106,3 @@ Making sense of the LOAD @-file, e.g. \<134-TENEX>ASSCL.CMD.
 - `%/NOSYSLIB/` - Prevents searching system libraries.
 - `%/SEGMENT:LOW/` - Load into low segment.
 - `%/SEGMENT:DEFAULT/` - Load into both? segments?
-
----
-
-The `LOD10X.RUN` script is for RUNFIL.  It starts `CCL` which does `LOAD @ASSCL.CMD`.  The `CMD` file is interpreted by `CCL`.
