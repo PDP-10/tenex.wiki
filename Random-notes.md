@@ -105,4 +105,4 @@ Making sense of the LOAD @-file, e.g. \<134-TENEX>ASSCL.CMD.
 
 ---
 
-Maybe the `.CMD` file is for CCL.
+The `LOD10X.RUN` script is for RUNFIL.  It starts `CCL` which does `LOAD @ASSCL.CMD`.  The `CMD` file is interpreted by `CCL`.
