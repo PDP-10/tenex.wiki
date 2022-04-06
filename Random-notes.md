@@ -80,3 +80,25 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Runn
 - [ ] PTR: undefined symbols: `OPNX8`, `OPNX9`.
 - [x] STRING
 - [x] POSTLD
+
+---
+
+Making sense of the LOAD @-file, e.g. \<134-TENEX>ASSCL.CMD.
+
+`/` starts a switch parsed by LOAD.  `%` starts a switch passed to LINK.
+
+- `/LINK` - "Obsolete".  Says to use LINK-10?
+- `%/NOINIT/` - Prevents loading of LINK's initial global symbol table (JOBDAT).
+- `/MAP:MAP` - Produce `MAP.MAP` loader map file.
+- `%/SYMSEG:L/` - Places the symbol table in the low segment.
+- `%/SET:.LOW.:200/` - Sets low segment location pointer.
+- `/MACRO` - Use MACRO to compile source files.
+- `%/NOLOCALS/` - Do no include local symbols in the symbol table.
+- `%/CORE:80K/` - Initial low segment size is 80K.
+- `/COMPILE` - Compile source files even if .REL files exist and are newer.
+- `%/SET:.LOW.:RESMA0/` - Sets low segment location pointer.
+- `%/LOCALS/` - Includes local symbols from a module in the symbol table.
+- `%/SEGMENT:HIGH/` - Load into high segment.
+- `%/NOSYSLIB/` - Prevents searching system libraries.
+- `%/SEGMENT:LOW/` - Load into low segment.
+- `%/SEGMENT:DEFAULT/` - Load into both? segments?
