@@ -117,3 +117,9 @@ Most assembler problems fixed by assembling STENEX with `INTERF==1`.
 ---
 
 SCHED.MAC problem solved by moving definitions of `LS RUNLST` and `LS RUNLSB` below definition of `MAXQ`.
+
+TENEX 1.34 has this fix:
+```
+;<134-TENEX>SCHED.MAC;317    25-FEB-75 14:26:47    EDIT BY CLEMENTS
+; MOVE DEFINITION OF MAXQ UP BEFORE USE OF IT TO AVOID PASS1 "V" ERRS
+```
