@@ -47,15 +47,15 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Runn
 - [x] PROLOG=PARAMS.AI,PROLOG
 - [x] VERSIO=VERSIO,SYSNAM
 - [x] LDINIT
-- [ ] SCHED - undefined symbol.
-- [ ] PAGEM - **crash**.
+- [x] SCHED - undefined symbol `MAXQ`
+- [ ] PAGEM - **crash**
 - [x] PISRV
 - [x] SWPMON
 - [x] FORKS
 - [x] TTYSRV
 - [x] IMPDV
 - [ ] DSK=DSK,DSKPAK - undefined symbols
-- [ ] DRM=DRMBRY
+- [x] DRM=DRMBRY
 - [x] FILEDE=PARAMS.AI,FILE
 - [x] PSDOTY
 - [x] DEVICE
@@ -113,3 +113,7 @@ Making sense of the CCL @-file, e.g. \<134-TENEX>ASSCL.CMD.
 ---
 
 Most assembler problems fixed by assembling STENEX with `INTERF==1`.
+
+---
+
+SCHED.MAC problem solved by moving definitions of `LS RUNLST` and `LS RUNLSB` below definition of `MAXQ`.
