@@ -54,7 +54,8 @@ Assembling with \<CUSPS>MACRO, as per the order in \<133-TENEX>ASSAIC.CMD.  Runn
 - [x] FORKS
 - [x] TTYSRV
 - [x] IMPDV
-- [ ] DSK - undefined symbols.
+- [ ] DSK=DSK,DSKPAK - undefined symbols
+- [ ] DRM=DRMBRY
 - [x] FILEDE=PARAMS.AI,FILE
 - [x] PSDOTY
 - [x] DEVICE
