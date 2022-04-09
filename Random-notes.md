@@ -128,7 +128,7 @@ TENEX 1.34 has this fix:
 
 ---
 
-Another RUNFIL says to use LOADER instead of CCL and LINK:
+Another RUNFIL (\<MON>LODX.SMX) says to use LOADER instead of CCL and LINK:
 
 ```
 LOADER
