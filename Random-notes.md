@@ -159,3 +159,11 @@ START
 
 SSAVE 0 677 AMON.SMX
 ```
+
+---
+
+I succeeded in linking a monitor by following entering the above into LOADER.  Except one thing: I removed the /F switch, i.e. from `(FMG)`.
+
+The .REL files were assembled as per the ASSA.SMX CCL script.
+
+The resulting core image should be STARTed once, and then the resident monitor should be saved from 20-377777, and the swappable monitor from 400000-777777.
