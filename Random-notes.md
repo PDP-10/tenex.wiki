@@ -166,4 +166,4 @@ I succeeded in linking a monitor by following entering the above into LOADER.  E
 
 The .REL files were assembled as per the ASSA.SMX CCL script.  I used the \<CUSPS> MACRO and LOADER.
 
-The resulting core image should be STARTed once, and then the resident monitor should be saved from 20-377777, and the swappable monitor from 400000-777777.
+The resulting core image should be STARTed once, and then the resident monitor should be saved from 20-377777, and the swappable monitor from 400000-777777.  You also get an RLRMON file which is the disk bootstrap.
