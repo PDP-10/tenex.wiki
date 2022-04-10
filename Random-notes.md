@@ -162,7 +162,7 @@ SSAVE 0 677 AMON.SMX
 
 ---
 
-I succeeded in linking a monitor by following entering the above into LOADER.  Except one thing: I removed the `/F` switch, i.e. from `(FMG)`.
+I succeeded in linking a monitor by entering the above into LOADER.  Except one thing: I removed the `/F` switch, i.e. from `(FMG)`.
 
 The .REL files were assembled as per the ASSA.SMX CCL script.  I used the \<CUSPS> MACRO and LOADER which I built before with no problems.
 
