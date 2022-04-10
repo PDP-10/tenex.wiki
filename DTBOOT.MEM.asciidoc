@@ -23,7 +23,7 @@
         4.0     Comparison with TENDMP                 6
         5.0     Compatibility with TOPS10 Monitor      6
         6.0     Assembly and READIN of DTBOOT          7
-        Appendix - DTBOOT Summary for Operators      8
+        Appendix - DTBOOT Summary for Operators        8
 
         1.0  PURPOSE OF DTBOOT
         DTBOOT is a bootstrap program intended to transfer  programs
