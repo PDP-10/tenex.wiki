@@ -162,8 +162,17 @@ SSAVE 0 677 AMON.SMX
 
 ---
 
-I succeeded in linking a monitor by following entering the above into LOADER.  Except one thing: I removed the /F switch, i.e. from `(FMG)`.
+I succeeded in linking a monitor by following entering the above into LOADER.  Except one thing: I removed the `/F` switch, i.e. from `(FMG)`.
 
-The .REL files were assembled as per the ASSA.SMX CCL script.  I used the \<CUSPS> MACRO and LOADER.
+The .REL files were assembled as per the ASSA.SMX CCL script.  I used the \<CUSPS> MACRO and LOADER which I built before with no problems.
 
-The resulting core image should be STARTed once, and then the resident monitor should be saved from 20-377777, and the swappable monitor from 400000-777777.  You also get an RLRMON file which is the disk bootstrap.
+The resulting core image should be STARTed once, and then the resident monitor should be saved from 20-377777, and the swappable monitor from 400000-777777.  You also get an RLRMON file which is a disk bootstrap; ignore this for now.
+
+---
+
+When the monitor is entered at location 100, it goes to EDDT.  From there we can examine the core image, make patches, set breakpoints, and start various monitor entry points.  The next logical step is to start from `SYSLOD` to refresh the disk and then enter the mini-exec to make a bit table.  From there it should be possible to load and run programs off DECtape or magtape.
+
+One of the first things that happens is that the resident monitor calls `GETSWM` to load the swappable monitor from DECtape.  To do this, it calls the linked-in TENDMP which has been primed with the command `0$M$TENEX SWP^M`.
+
+I wrote a tool to create a DECtape image in the format TENDMP expects: https://github.com/larsbrinkhoff/pdp10-its-disassembler/pull/129  
+With TD10 debugging messages enabled, I see that calling `SYSLOD` now reads TENEX.SWP from the tape.  The last part matches the end of the file; so far so good.  However, after this the monitor seems stuck and nothing else happens.
