@@ -176,3 +176,7 @@ One of the first things that happens is that the resident monitor calls `GETSWM`
 
 I wrote a tool to create a DECtape image in the format TENDMP expects: https://github.com/larsbrinkhoff/pdp10-its-disassembler/pull/129  
 With TD10 debugging messages enabled, I see that calling `SYSLOD` now reads TENEX.SWP from the tape.  The last part matches the end of the file; so far so good.  However, after this the monitor seems stuck and nothing else happens.
+
+---
+
+There was a problem in the DK10 timer device.  Taking an interrupt and clearing the done flag doesn't properly clear the interrupt conditions.  A patch from Cornwell fixed the problem.  Next stop is `WRMON` calling the `DSKOP` JSYS to write the resident monitor to disk.  The system does poke the RP10 a bit, but never returns from `DSKOP`.
