@@ -8,6 +8,10 @@ The tape format is an older version of what TOPS-20 DUMPER uses.
 
 A DUMPER tape consists of a series of 518-word records, where the first six words is a header and the following 512 words are data.  The first record is a tape header.  After this follows files, or optionally, directory data.  A file is started by a file header record, followed by data records, and ended by a file trailer.  The tape is terminated by a tape trailer and a tape mark.
 
+### RECORD HEADER
+
+...
+
 ### RECORD TYPES
 
 | Record Type | Number
