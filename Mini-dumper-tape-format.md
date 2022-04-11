@@ -1,3 +1,3 @@
-The TENEX tape backup program is called MINI-DUMPER or just DUMPER.  It's written in FAIL.
+The TENEX tape backup program is called MINI-DUMPER or just DUMPER.  It was written by Ray Tomlinson April 1971, in FAIL assembly language.  The oldest version on record is from December 1971, and the newest is from February 1982.
 
 The tape format is an older version of what TOPS-20 DUMPER uses.
