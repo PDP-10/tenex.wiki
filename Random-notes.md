@@ -180,3 +180,13 @@ With TD10 debugging messages enabled, I see that calling `SYSLOD` now reads TENE
 ---
 
 There was a problem in the DK10 timer device.  Taking an interrupt and clearing the done flag doesn't properly clear the interrupt conditions.  A patch from Cornwell fixed the problem.  Next stop is `WRMON` calling the `DSKOP` JSYS to write the resident monitor to disk.  The system does poke the RP10 a bit, but never returns from `DSKOP`.
+
+---
+
+Patching out the calls to `WRMON` and `WRSWM` at `ULKSM1+17` and `DTAINI` at `FILINI+33` gets us this:
+
+```
+DO YOU REALLY WANT TO CLOBBER THE DISC BY RE-INITIALIZING? Y
+OK, YOU ASKED FOR IT.
+TENEX RESTARTING, WAIT... NO CHECKDSK
+```
