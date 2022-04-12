@@ -8,6 +8,18 @@ The tape format is an older version of what TOPS-20 DUMPER uses.
 
 A DUMPER tape consists of a series of 518-word records, where the first six words is a header and the following 512 words are data.  The first record is a tape header.  After this follows files, or optionally, directory data.  A file is started by a file header record, followed by data records, and ended by a file trailer.  The tape is terminated by a tape trailer and a tape mark.
 
+### TAPE FORMATS
+
+There is a tape format number stored in the tape header.  The Mini-dumper uses format number 0.
+
+| Format | Description
+| --- | ---
+| 0 | BBN
+| 3 | "Full dir spec"
+| 4 | Lowest legal format for latest DUMER
+| 5 | Encrypted passwords
+| 6 | "Tonext" record type
+
 ### RECORD HEADER
 
 All records have a six-word header.
@@ -20,6 +32,8 @@ All records have a six-word header.
 | 3 | Page number
 | 4 | Type
 | 5 | Sequence number
+
+Mini-dumper expects the sequence number to start with 2, whereas later versions begin with 1.
 
 ### RECORD TYPES
 
