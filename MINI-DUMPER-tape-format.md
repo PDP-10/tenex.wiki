@@ -10,7 +10,7 @@ A DUMPER tape consists of a series of 518-word records, where the first six word
 
 ### TAPE FORMATS
 
-There is a tape format number stored in the tape header.  The Mini-dumper uses format number 0.
+There is a tape format number stored in the tape header.  The Mini-dumper is retroactively assigned format number 0.
 
 | Format | Description
 | --- | ---
@@ -49,6 +49,17 @@ Mini-dumper expects the sequence number to start with 2, whereas later versions 
 ### DATA RECORD
 
 ### TAPE HEADER
+
+In format 0, the data is just a NUL-terminated saveset name.
+
+If format 4, the data is:
+
+| Record offset | Description
+| --- | ---
+| 6 | Tape format number.
+| 7 | "BFMSG" - offset from header to start of saveset name?
+| 8 | Timestamp for saveset.
+| 6+BFMSG | Saveset name.
 
 ### FILE HEADER
 
