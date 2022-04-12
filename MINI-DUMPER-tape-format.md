@@ -2,7 +2,7 @@ The original TENEX tape backup program is called Mini-Dumper or just DUMPER.  It
 
 (As a historical aside, the Mini-Dumper user interface was considered atrocious which inspired making a command line library similar to the EXEC facility.  This was later moved inside the TOPS-20 monitor.)
 
-The tape format is an older version of what TOPS-20 DUMPER uses.
+The tape format is an older version of what TOPS-20 DUMPER uses.  This describes DUMPER format 4: http://bitsavers.informatik.uni-stuttgart.de/pdf/dec/pdp10/Dumper_And_Backup_Tape_Formats_Oct82.pdf
 
 ### OVERVIEW
 
@@ -14,11 +14,11 @@ There is a tape format number stored in the tape header.  The Mini-dumper uses f
 
 | Format | Description
 | --- | ---
-| 0 | BBN
-| 3 | "Full dir spec"
-| 4 | Lowest legal format for latest DUMER
-| 5 | Encrypted passwords
-| 6 | "Tonext" record type
+| 0 | BBN original format.
+| 3 | "Full dir spec".
+| 4 | Lowest legal format for latest DUMPER.
+| 5 | Encrypted passwords.
+| 6 | "Tonext" record type.
 
 ### RECORD HEADER
 
