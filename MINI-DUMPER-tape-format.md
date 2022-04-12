@@ -46,4 +46,16 @@ Mini-dumper expects the sequence number to start with 2, whereas later versions 
 | Tape trailer | 4
 | User directory | 5
 
-### FILE DESCRIPTOR BLOCK
+### DATA RECORD
+
+### TAPE HEADER
+
+### FILE HEADER
+
+File descriptor block.
+
+### FILE TRAILER
+
+### TAPE TRAILER
+
+### USER DIRECTORY
