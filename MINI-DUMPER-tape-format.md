@@ -1,6 +1,6 @@
-The original TENEX tape backup program is called Mini-Dumper or just DUMPER.  It was written by Ray Tomlinson April 1971, in FAIL assembly language.  The oldest version on record is from December 1971, and the newest is from February 1982.  There is also a more elaborate program called BSYS, written at Stanford.
+The original TENEX tape backup program is called MINI-DUMPER or just DUMPER.  It was written by Ray Tomlinson April 1971, in FAIL assembly language.  The oldest version on record is from December 1971, and the newest is from February 1982.  There is also a more elaborate program called BSYS, written at Stanford.
 
-(As a historical aside, the Mini-Dumper user interface was considered atrocious which inspired making a command line library similar to the EXEC facility.  This was later moved inside the TOPS-20 monitor.)
+(As a historical aside, the MINI-DUMPER user interface was considered atrocious which inspired making a command line library similar to the EXEC facility.  This was later moved inside the TOPS-20 monitor.)
 
 The tape format is an older version of what TOPS-20 DUMPER uses.  This describes DUMPER format 4: http://bitsavers.informatik.uni-stuttgart.de/pdf/dec/pdp10/Dumper_And_Backup_Tape_Formats_Oct82.pdf
 
@@ -8,11 +8,11 @@ The tape format is an older version of what TOPS-20 DUMPER uses.  This describes
 
 A DUMPER tape consists of a series of 518-word records, where the first six words is a header and the following 512 words are data.  The first record is a tape header.  After this follows files, or optionally, directory data.  A file is started by a file header record, followed by data records, and ended by a file trailer.  The tape is terminated by a tape trailer.
 
-DUMPER normally don't write any tape marks except to terminate a saveset.  Mini-Dumper is much more particular about tape marks and requires them before a file header and after a file trailer.
+DUMPER normally don't write any tape marks except to terminate a saveset.  MINI-DUMPER is much more particular about tape marks and requires them before a file header and after a file trailer.
 
 ### TAPE FORMATS
 
-There is a tape format number stored in the tape header.  The Mini-dumper is retroactively assigned format number 0, and doesn't have the format stored in the tape header.
+There is a tape format number stored in the tape header.  MINI-DUMPER is retroactively assigned format number 0, and doesn't have the format number stored in the tape header.
 
 | Format | Description
 | --- | ---
@@ -35,7 +35,7 @@ All records have a six-word header.
 | 4 | Type
 | 5 | Sequence number
 
-Mini-dumper expects the sequence number to start with 2, whereas later versions begin with 1.
+MINI-DUMPER expects the sequence number to start with 2, whereas later versions begin with 1.
 
 ### RECORD TYPES
 
