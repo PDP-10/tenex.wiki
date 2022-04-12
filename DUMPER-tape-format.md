@@ -35,7 +35,7 @@ All records have a six-word header.
 | 4 | Record type | See below.
 | 5 | Sequence number | See below.
 
-The checksum is computed over all 518 words in the record, with the checksum set to 0.  For formats 0-4, it's a one's complement sum.  For format 5-6, it the sum is first rotated one step to the left and then adding in the data. 
+The checksum is computed over all 518 words in the record, with the checksum set to 0.  For formats 0-4, it's a one's complement sum.  For format 5, it the sum is first rotated one step to the left and then adding in the data. 
 
 MINI-DUMPER expects the sequence number to start with 2, whereas later versions begin with 1.  Normally each record increments the sequence number by 1, but a MINI-DUMPER tape header increments it by 2.
 
