@@ -26,14 +26,14 @@ There is a tape format number stored in the tape header.  MINI-DUMPER is retroac
 
 All records have a six-word header.
 
-| Offset | Description
-| --- | ---
-| 0 | Checksum
-| 1 | Access
-| 2 | Tape number
-| 3 | Page number
-| 4 | Type
-| 5 | Sequence number
+| Offset | Type | Description
+| --- | --- | ---
+| 0 | Checksum | See below.
+| 1 | Access | Unused, set to 0.
+| 2 | Tape number | Starts from 1.
+| 3 | Page number | Starts from 0 in data pages; other records set to 0.
+| 4 | Record type | See below.
+| 5 | Sequence number | See below.
 
 The checksum is computed over all 518 words in the record, with the checksum set to 0.  For formats 0-4, it's a one's complement sum.  For format 5-6, it the sum is first rotated one step to the left and then adding in the data. 
 
