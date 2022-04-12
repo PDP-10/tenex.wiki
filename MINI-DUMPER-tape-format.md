@@ -10,7 +10,16 @@ A DUMPER tape consists of a series of 518-word records, where the first six word
 
 ### RECORD HEADER
 
-...
+All records have a six-word header.
+
+| Offset | Description
+| --- | ---
+| 0 | Sequence number
+| 1 | Type
+| 2 | Page number
+| 3 | Tape number
+| 4 | Access
+| 5 | Checksum
 
 ### RECORD TYPES
 
@@ -22,3 +31,5 @@ A DUMPER tape consists of a series of 518-word records, where the first six word
 | File trailer | 3
 | Tape trailer | 4
 | User directory | 5
+
+### FILE DESCRIPTOR BLOCK
