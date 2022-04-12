@@ -67,10 +67,14 @@ If format 4, the data is:
 
 ### FILE HEADER
 
-File descriptor block.
+In format 0, the only file header data is an ASCIZ string in the format DEV:<DIRECTORY>NAME.TYPE;VERSION;P123456;AUSER.
+
+Other formats have an FDB, file descriptor block at offset 200 (octal) from the record header.
 
 ### FILE TRAILER
 
 ### TAPE TRAILER
 
 ### USER DIRECTORY
+
+These are optional in all formats.
