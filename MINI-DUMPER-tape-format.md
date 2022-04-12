@@ -14,12 +14,12 @@ All records have a six-word header.
 
 | Offset | Description
 | --- | ---
-| 0 | Sequence number
-| 1 | Type
-| 2 | Page number
-| 3 | Tape number
-| 4 | Access
-| 5 | Checksum
+| 0 | Checksum
+| 1 | Access
+| 2 | Tape number
+| 3 | Page number
+| 4 | Type
+| 5 | Sequence number
 
 ### RECORD TYPES
 
