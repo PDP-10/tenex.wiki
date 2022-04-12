@@ -10,7 +10,7 @@ A DUMPER tape consists of a series of 518-word records, where the first six word
 
 ### TAPE FORMATS
 
-There is a tape format number stored in the tape header.  The Mini-dumper is retroactively assigned format number 0.
+There is a tape format number stored in the tape header.  The Mini-dumper is retroactively assigned format number 0, and doesn't have the format stored in the tape header.
 
 | Format | Description
 | --- | ---
