@@ -8,7 +8,7 @@
 | SRI-ARC | KA10 | 45 | 1.34 | Rindfleisch \<MON>, \<133-SUB>
 | SRI-NIC | F3 | | 1.34 | Rindfleisch \<TCP-TENEX>
 | ISI-A, B | KI10 | 150, 244 | | Rindfleisch \<MON>, \<133-SUB>
-| SUMEX-AIM | KI10 | 56 | | Rindfleisch
+| SUMEX-AIM | KI10 | 56 | | Rindfleisch \<MON>, \<133-TENEX>
 | RUTGERS | KI10 | 15 | | Rindfleisch \<MON>
 | MAXC1, MAXC2 | MAXC | 34, 160 | 1.34 | Rindfleisch \<PUP>
-| Symbolics | F2 | | | http://www.bitsavers.org/bits/Foonly/
+| Symbolics | F2 | | 1.35 | http://www.bitsavers.org/bits/Foonly/
