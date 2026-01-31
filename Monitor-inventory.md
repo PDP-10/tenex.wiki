@@ -1,7 +1,7 @@
 | Computer | Model | Host | Version | Source
 | --- | --- | --- | --- | ---
-| BBN-A, B | KA10 | 69 | 1.28 | ToTS
-| BBN-A, B | KA10 | 69, 133 | 1.29 | Warren tape
+| BBN-A, B | KA10 | 69 | 1.28 | ToTS TENEX;
+| BBN-A, B | KA10 | 69, 133 | 1.29 | Warren tape \<TENEXDLM>, \<DLM/TEMP>
 | BBN-C | KA10 | | 1.34 | https://bitsavers.org/bits/BBN/Tenex/
 | BBN-C | KA10 | 241 | 1.34 | Rindfleisch \<133-TENEX>
 | SRI-AI | KA10 | 66 | 1.33 | Rindfleisch \<133-TENEX>
@@ -11,4 +11,4 @@
 | SUMEX-AIM | KI10 | 56 | | Rindfleisch \<MON>, \<133-TENEX>
 | RUTGERS | KI10 | 15 | | Rindfleisch \<MON>
 | MAXC1, MAXC2 | MAXC | 34, 160 | 1.34 | Rindfleisch \<PUP>
-| Symbolics | F2 | | 1.35 | http://www.bitsavers.org/bits/Foonly/
+| Symbolics | F2 | | 1.35 | http://www.bitsavers.org/bits/Foonly/ \<FOONEX>
