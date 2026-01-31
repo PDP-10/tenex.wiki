@@ -1,7 +1,7 @@
 | Computer | Model | Host | Version | Source
 | --- | --- | --- | --- | ---
-| BBN-A, B | KA10 | | 1.28 | ToTS
-| BBN-A, B | KA10 | | 1.29 | Warren tape
+| BBN-A, B | KA10 | 69 | 1.28 | ToTS
+| BBN-A, B | KA10 | 69, 133 | 1.29 | Warren tape
 | BBN-C | KA10 | | 1.34 | https://bitsavers.org/bits/BBN/Tenex/
 | SRI-AI | KA10 | 66 | | Rindfleisch
 | SRI-ARC | KA10 | 45 | 1.34 | Rindfleisch 
