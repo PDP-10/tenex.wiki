@@ -1,6 +1,9 @@
-| Site | Version | Source
-| --- | --- | ---
-| BBN A, B | 1.29 | Warren tape
-| BBN C | 1.34 | https://bitsavers.org/bits/BBN/Tenex/
-| SUMEX-AIM | | Rindfleisch backups
-| Symbolics | | http://www.bitsavers.org/bits/Foonly/
+| Computer | Model | Version | Source
+| --- | --- | --- | ---
+| BBN A, B | KA10 | 1.28 | ToTS
+| BBN A, B | KA10 | 1.29 | Warren tape
+| BBN C | KA10 | 1.34 | https://bitsavers.org/bits/BBN/Tenex/
+| SRI-NIC | F3 | 1.34 | Rindfleisch backups 
+| SUMEX-AIM | KI10 | | Rindfleisch backups
+| MAXC1, MAXC2 | MAXC | 1.34 | Rindfleisch backups
+| Symbolics | F2 | | http://www.bitsavers.org/bits/Foonly/
