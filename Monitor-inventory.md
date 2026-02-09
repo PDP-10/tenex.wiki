@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | ---
 | BBN-A, B | KA10 | 69 | 1.28 | ToTS [TENEX;](https://github.com/PDP-10/its-vault/tree/master/files/tenex)
 | BBN-A, B | KA10 | 69, 133 | 1.29 | Warren tape \<TENEXDLM>, \<DLM/TEMP>
-| IMSSS | KI10 | | 1.31 | "To Sweden" tape \<MON>
+| IMSSS | KI10 | | 1.31 | "To Sweden from IMSSS" tape \<MON>
 | BBN-C | KA10 | | 1.34 | https://bitsavers.org/bits/BBN/Tenex/
 | BBN-C | KA10 | 241 | 1.34 | Rindfleisch \<133-TENEX>
 | SRI-AI | KA10 | 66 | 1.33 | Rindfleisch \<133-TENEX>
