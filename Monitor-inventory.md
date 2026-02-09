@@ -12,4 +12,4 @@
 | SUMEX-AIM | KI10 | 56 | | Rindfleisch \<MON>, \<133-TENEX>
 | RUTGERS | KI10 | 15 | | Rindfleisch \<MON>
 | MAXC1, MAXC2 | MAXC | 34, 160 | 1.34 | Rindfleisch [\<PUP>](https://github.com/PDP-10/maxc/tree/master/monitor)
-| SCRC | F2 | | 1.35 | http://www.bitsavers.org/bits/Foonly/ \<FOONEX>
+| SCRC | F2 | | 1.35 | http://bitsavers.org/bits/Foonly/ [\<FOONEX>](https://github.com/PDP-10/FOONEX/tree/master/FOONEX)
